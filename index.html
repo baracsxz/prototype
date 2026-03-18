@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Total Health Check Diagnostics Corp.</title>
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <div class="login-page">
+        <div class="login-container">
+            <!-- Logo and Title -->
+            <div class="login-header">
+                <div class="logo-circle">
+                        <img src="images/totallogo.jpg">
+                </div>
+                <h1>Total Health Check</h1>
+                <p class="subtitle">Diagnostics Corporation</p>
+                <div class="badge">Patient Management System</div>
+            </div>
+
+            <!-- Login Form -->
+            <div class="login-form-card">
+                <h2>Login to System</h2>
+                <form id="loginForm">
+                    <!-- Username Field -->
+                    <div class="form-group">
+                        <label>Username</label>
+                        <div class="input-with-icon">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                            <input type="text" placeholder="Enter your username" required>
+                        </div>
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="form-group">
+                        <label>Password</label>
+                        <div class="input-with-icon">
+                            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                            <input type="password" placeholder="Enter your password" required>
+                        </div>
+                    </div>
+
+                    <!-- Remember Me -->
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-link">Forgot password?</a>
+                    </div>
+
+                    <!-- Login Button -->
+                    <button type="submit" class="btn-primary">Login to Dashboard</button>
+                </form>
+
+                <!-- Divider -->
+                <div class="login-footer">
+                    <p>Authorized personnel only</p>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer-text">
+                <p>&copy; 2026 Total Health Check Diagnostics Corp.</p>
+                <p>Patient Appointment & Medical Records System</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            window.location.href = 'dashboard.html';
+        });
+    </script>
+</body>
+</html>

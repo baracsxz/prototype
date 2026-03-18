@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Records - Total Health Check Diagnostics Corp.</title>
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-content">
+                <div class="navbar-logo">
+                    <div class="navbar-logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2c0 1.1.9 2 2 2h5v5c0 1.1.9 2 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2h-2z"/>
+                        </svg>
+                    </div>
+                    <div class="navbar-logo-text">
+                        <h1>Total Health Check</h1>
+                        <p>Diagnostics Corp.</p>
+                    </div>
+                </div>
+
+                <div class="navbar-menu">
+                    <a href="dashboard.html" class="navbar-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"/>
+                            <rect x="14" y="3" width="7" height="7"/>
+                            <rect x="14" y="14" width="7" height="7"/>
+                            <rect x="3" y="14" width="7" height="7"/>
+                        </svg>
+                        Dashboard
+                    </a>
+                    <a href="patient.html" class="navbar-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="8.5" cy="7" r="4"/>
+                            <line x1="20" y1="8" x2="20" y2="14"/>
+                            <line x1="23" y1="11" x2="17" y2="11"/>
+                        </svg>
+                        Register Patient
+                    </a>
+                    <a href="doctor.html" class="navbar-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2c0 1.1.9 2 2 2h5v5c0 1.1.9 2 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2h-2z"/>
+                        </svg>
+                        Manage Doctors
+                    </a>
+                    <a href="appointment.html" class="navbar-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="16" y1="2" x2="16" y2="6"/>
+                            <line x1="8" y1="2" x2="8" y2="6"/>
+                            <line x1="3" y1="10" x2="21" y2="10"/>
+                        </svg>
+                        Book Appointment
+                    </a>
+                    <a href="record.html" class="navbar-link active">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                        </svg>
+                        Medical Records
+                    </a>
+                </div>
+
+                <a href="index.html" class="navbar-logout">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                        <polyline points="16 17 21 12 16 7"/>
+                        <line x1="21" y1="12" x2="9" y2="12"/>
+                    </svg>
+                    Logout
+                </a>
+
+                <button class="navbar-toggle" onclick="toggleMobileMenu()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="dashboard.html" class="navbar-link">Dashboard</a>
+                <a href="patient.html" class="navbar-link">Register Patient</a>
+                <a href="doctors.html" class="navbar-link">Manage Doctors</a>
+                <a href="appointment.html" class="navbar-link">Book Appointment</a>
+                <a href="record.html" class="navbar-link active">Medical Records</a>
+                <a href="index.html" class="navbar-logout">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Header -->
+            <div class="page-header">
+                <div class="page-title">
+                    <div class="page-icon green">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1>Medical Records</h1>
+                        <p>View and manage patient medical records</p>
+                    </div>
+                </div>
+                <button class="btn-secondary btn-with-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"/>
+                        <line x1="5" y1="12" x2="19" y2="12"/>
+                    </svg>
+                    Add New Record
+                </button>
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="card">
+                <div class="card-body" style="padding: 16px;">
+                    <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                        <div class="search-bar" style="flex: 1; min-width: 250px; margin: 0;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="m21 21-4.35-4.35"/>
+                            </svg>
+                            <input type="text" placeholder="Search by patient name, ID, or record type...">
+                        </div>
+                        <button class="btn-outline">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+                            </svg>
+                            Filter
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Records Table -->
+            <div class="card">
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Patient Info</th>
+                                <th>Record Type</th>
+                                <th>Date</th>
+                                <th>Doctor</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div style="font-weight: 500; color: var(--gray-900);">Juan Dela Cruz</div>
+                                    <div style="font-size: 14px; color: var(--gray-500);">PID-001</div>
+                                </td>
+                                <td>
+                                    <span class="badge-status" style="background: #e0f2fe; color: var(--primary-cyan);">Laboratory Results</span>
+                                </td>
+                                <td>Mar 15, 2026</td>
+                                <td>Dr. Maria Santos</td>
+                                <td><span class="badge-status badge-completed">Completed</span></td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="btn-icon btn-view" onclick="viewRecord(1)">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                                <circle cx="12" cy="12" r="3"/>
+                                            </svg>
+                                        </button>
+                                        <button class="btn-icon btn-download">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                                <polyline points="7 10 12 15 17 10"/>
+                                                <line x1="12" y1="15" x2="12" y2="3"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div style="font-weight: 500; color: var(--gray-900);">Maria Garcia</div>
+                                    <div style="font-size: 14px; color: var(--gray-500);">PID-002</div>
+                                </td>
+                                <td>
+                                    <span class="badge-status" style="background: #e0f2fe; color: var(--primary-cyan);">Consultation</span>
+                                </td>
+                                <td>Mar 14, 2026</td>
+                                <td>Dr. Jose Reyes</td>
+                                <td><span class="badge-status badge-completed">Completed</span></td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="btn-icon btn-view" onclick="viewRecord(2)">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                                <circle cx="12" cy="12" r="3"/>
+                                            </svg>
+                                        </button>
+                                        <button class="btn-icon btn-download">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                                <polyline points="7 10 12 15 17 10"/>
+                                                <line x1="12" y1="15" x2="12" y2="3"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div style="font-weight: 500; color: var(--gray-900);">Pedro Gonzales</div>
+                                    <div style="font-size: 14px; color: var(--gray-500);">PID-003</div>
+                                </td>
+                                <td>
+                                    <span class="badge-status" style="background: #e0f2fe; color: var(--primary-cyan);">X-Ray Results</span>
+                                </td>
+                                <td>Mar 12, 2026</td>
+                                <td>Dr. Ana Lopez</td>
+                                <td><span class="badge-status badge-completed">Completed</span></td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="btn-icon btn-view" onclick="viewRecord(3)">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                                <circle cx="12" cy="12" r="3"/>
+                                            </svg>
+                                        </button>
+                                        <button class="btn-icon btn-download">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                                <polyline points="7 10 12 15 17 10"/>
+                                                <line x1="12" y1="15" x2="12" y2="3"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div style="font-weight: 500; color: var(--gray-900);">Sofia Ramos</div>
+                                    <div style="font-size: 14px; color: var(--gray-500);">PID-004</div>
+                                </td>
+                                <td>
+                                    <span class="badge-status" style="background: #e0f2fe; color: var(--primary-cyan);">Laboratory Results</span>
+                                </td>
+                                <td>Mar 10, 2026</td>
+                                <td>Dr. Carlos Tan</td>
+                                <td><span class="badge-status badge-pending">Pending Review</span></td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="btn-icon btn-view" onclick="viewRecord(4)">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                                <circle cx="12" cy="12" r="3"/>
+                                            </svg>
+                                        </button>
+                                        <button class="btn-icon btn-download">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                                <polyline points="7 10 12 15 17 10"/>
+                                                <line x1="12" y1="15" x2="12" y2="3"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div style="font-weight: 500; color: var(--gray-900);">Miguel Torres</div>
+                                    <div style="font-size: 14px; color: var(--gray-500);">PID-005</div>
+                                </td>
+                                <td>
+                                    <span class="badge-status" style="background: #e0f2fe; color: var(--primary-cyan);">Consultation</span>
+                                </td>
+                                <td>Mar 8, 2026</td>
+                                <td>Dr. Lisa Chen</td>
+                                <td><span class="badge-status badge-completed">Completed</span></td>
+                                <td>
+                                    <div class="table-actions">
+                                        <button class="btn-icon btn-view" onclick="viewRecord(5)">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                                                <circle cx="12" cy="12" r="3"/>
+                                            </svg>
+                                        </button>
+                                        <button class="btn-icon btn-download">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                                <polyline points="7 10 12 15 17 10"/>
+                                                <line x1="12" y1="15" x2="12" y2="3"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="recordModal" style="display: none;">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Medical Record Details</h2>
+                <button class="modal-close" onclick="closeModal()">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <label>Patient Name</label>
+                        <p id="modalPatientName">Juan Dela Cruz</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Patient ID</label>
+                        <p id="modalPatientId">PID-001</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Record Type</label>
+                        <p id="modalRecordType">Laboratory Results</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Date</label>
+                        <p id="modalDate">2026-03-15</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Attending Doctor</label>
+                        <p id="modalDoctor">Dr. Maria Santos</p>
+                    </div>
+                    <div class="detail-item">
+                        <label>Status</label>
+                        <p id="modalStatus">Completed</p>
+                    </div>
+                </div>
+                <div class="detail-section">
+                    <label>Diagnosis</label>
+                    <p id="modalDiagnosis" style="margin-top: 4px;">Annual Check-up</p>
+                </div>
+                <div class="detail-section">
+                    <label>Tests Performed</label>
+                    <p id="modalTests" style="margin-top: 4px;">CBC, Lipid Profile, Blood Sugar</p>
+                </div>
+                <div style="display: flex; gap: 12px; padding-top: 16px;">
+                    <button class="btn-secondary" style="flex: 1;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7 10 12 15 17 10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                        Download Record
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('active');
+        }
+
+        const records = {
+            1: {
+                patientName: 'Juan Dela Cruz',
+                patientId: 'PID-001',
+                recordType: 'Laboratory Results',
+                date: '2026-03-15',
+                doctor: 'Dr. Maria Santos',
+                status: 'Completed',
+                diagnosis: 'Annual Check-up',
+                tests: 'CBC, Lipid Profile, Blood Sugar'
+            },
+            2: {
+                patientName: 'Maria Garcia',
+                patientId: 'PID-002',
+                recordType: 'Consultation',
+                date: '2026-03-14',
+                doctor: 'Dr. Jose Reyes',
+                status: 'Completed',
+                diagnosis: 'Common Cold',
+                tests: 'Paracetamol 500mg, Vitamin C'
+            },
+            3: {
+                patientName: 'Pedro Gonzales',
+                patientId: 'PID-003',
+                recordType: 'X-Ray Results',
+                date: '2026-03-12',
+                doctor: 'Dr. Ana Lopez',
+                status: 'Completed',
+                diagnosis: 'Minor Fracture',
+                tests: 'Cast applied, follow-up in 2 weeks'
+            },
+            4: {
+                patientName: 'Sofia Ramos',
+                patientId: 'PID-004',
+                recordType: 'Laboratory Results',
+                date: '2026-03-10',
+                doctor: 'Dr. Carlos Tan',
+                status: 'Pending Review',
+                diagnosis: 'Pending',
+                tests: 'Urinalysis, ECG'
+            },
+            5: {
+                patientName: 'Miguel Torres',
+                patientId: 'PID-005',
+                recordType: 'Consultation',
+                date: '2026-03-08',
+                doctor: 'Dr. Lisa Chen',
+                status: 'Completed',
+                diagnosis: 'Hypertension Follow-up',
+                tests: 'Losartan 50mg, Low-salt diet'
+            }
+        };
+
+        function viewRecord(id) {
+            const record = records[id];
+            document.getElementById('modalPatientName').textContent = record.patientName;
+            document.getElementById('modalPatientId').textContent = record.patientId;
+            document.getElementById('modalRecordType').textContent = record.recordType;
+            document.getElementById('modalDate').textContent = record.date;
+            document.getElementById('modalDoctor').textContent = record.doctor;
+            document.getElementById('modalStatus').textContent = record.status;
+            document.getElementById('modalDiagnosis').textContent = record.diagnosis;
+            document.getElementById('modalTests').textContent = record.tests;
+            
+            document.getElementById('recordModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('recordModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('recordModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
